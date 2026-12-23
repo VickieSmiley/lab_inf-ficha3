@@ -4,7 +4,7 @@ GIT COMMANDS – U-CATCH PRO DEVELOPMENT
 Creates a new Git repository to track project changes.
 
 2. git status
-Displays the current state of the working directory.
+Shows modified, staged and untracked files in the repository.
 
 3. git add
 Adds files to the staging area before committing changes.
