@@ -51,3 +51,5 @@ Laboratories practical assignment on Git and GitHub.
 It demonstrates version control, project documentation,
 branch management, commits and collaborative
 software development.
+
+This repository demonstrates Git and GitHub version control workflows
