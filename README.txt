@@ -1,4 +1,4 @@
-U-CATCH PRO – Git and GitHub Practical Assignment
+U-CATCH PRO – Rainfall-Runoff Modelling Software
 
 A Rainfall-Runoff Modelling Application for Ungauged Catchments
 
