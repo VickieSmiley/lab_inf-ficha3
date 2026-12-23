@@ -1,0 +1,10 @@
+VIRTUAL MACHINE COMMANDS – U-CATCH PRO DEVELOPMENT
+
+1. python --version
+Checks the installed Python version.
+
+2. pip list
+Displays installed Python packages.
+
+3. python -m venv venv
+Creates a virtual environment for project dependencies.
