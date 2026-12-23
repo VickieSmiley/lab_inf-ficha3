@@ -1,0 +1,10 @@
+GIT COMMANDS – U-CATCH PRO DEVELOPMENT
+
+1. git init
+Initialises a new Git repository in the project folder.
+
+2. git status
+Displays the current state of the working directory.
+
+3. git add
+Adds files to the staging area before committing changes.
