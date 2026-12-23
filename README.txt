@@ -1,4 +1,4 @@
-U-CATCH PRO – Rainfall-Runoff Modelling Software
+U-CATCH PRO – Rainfall-Runoff Modelling Application
 
 A Rainfall-Runoff Modelling Application for Ungauged Catchments
 
